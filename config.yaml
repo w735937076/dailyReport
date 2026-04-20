@@ -1,0 +1,47 @@
+# DailyReport 配置文件
+# 请根据实际情况修改以下配置
+
+# Git 仓库配置
+git:
+  repos:
+    - name: "DevOps项目"
+      path: "D:/NickProject/DevOps"
+    - name: "Nick云项目"
+      path: "D:/IdeaSelfSpace/NickCloud"
+    # 远程仓库示例:
+    # - name: "远程项目"
+    #   remote: "https://github.com/user/project.git"
+    #   branch: "main"
+
+  # Git 账号 (用于远程仓库拉取，填写 token 或密码)
+  account:
+    username: "Nick"
+    password: "QQmm@52145236&99"
+
+# Minimax AI 配置
+ai:
+  apiKey: "sk-cp-6I5tp7d-7pibTk5xaj8L4Vtu-xqjAYPYKVbcaVs2Uc9ReOTMNKhrkCDNAooVKwV4XOvnQI8sptJv8bZqeE2RRa82wkhLTqCd7OO4H2r-jsHqvYP7Gs830YY"
+  baseUrl: "https://api.minimaxi.com/v1"
+  model: "MiniMax-M2.7-highspeed"
+  maxRetries: 3
+  retryDelayMs: 1000
+
+# 报告输出配置
+report:
+  # Excel 模板目录
+  templateDir: "./templates"
+  # 输出目录
+  outputDir: "./output"
+  # 日报模板文件名
+  dailyTemplate: "daily_template.xlsx"
+  # 周报模板文件名
+  weeklyTemplate: "weekly_template.xlsx"
+  # 月报模板文件名
+  monthlyTemplate: "monthly_template.xlsx"
+
+# 定时任务配置
+scheduler:
+  # 是否启用定时生成
+  enabled: false
+  # cron 表达式 (默认每天 18:00)
+  cron: "0 0 18 * * ?"
