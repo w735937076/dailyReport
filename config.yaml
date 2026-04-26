@@ -4,10 +4,12 @@
 # Git 仓库配置
 git:
   repos:
-    - name: "DevOps项目"
-      path: "D:/NickProject/DevOps"
-    - name: "Nick云项目"
-      path: "D:/IdeaSelfSpace/NickCloud"
+    - name: "基金项目"
+      path: "E:/IdeaWorkSpace/td-fund-org"
+    - name: "圈子项目"
+      path: "E:/IdeaWorkSpace/td-quanzi-server"
+    - name: "运营辅助平台项目"
+      path: "E:/IdeaWorkSpace/Auxiliary"
     # 远程仓库示例:
     # - name: "远程项目"
     #   remote: "https://github.com/user/project.git"
@@ -15,7 +17,7 @@ git:
 
   # Git 账号 (用于远程仓库拉取，填写 token 或密码)
   account:
-    username: "Nick"
+    username: "汪志立"
     password: "QQmm@52145236&99"
 
 # Minimax AI 配置
